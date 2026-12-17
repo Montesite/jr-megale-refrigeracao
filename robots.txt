@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.jrmegale.com.br/sitemap.xml
+Sitemap: https://jrmegale.com.br/sitemap.xml
